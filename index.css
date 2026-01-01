@@ -17,6 +17,9 @@
   text-align: center;
   padding: 10px 0;
 }
+.content {
+  width: 100%;
+}
 .content input {
   width: 90%;
   padding: 9px;
@@ -24,7 +27,9 @@
   border: none;
   border-bottom: 2px solid #ccc;
 }
-button {
+.content button {
+  float: right;
+  margin-right: 10px;
   background-color: #4CAF50;
   color: white;
   padding: 4px 11px;
@@ -92,3 +97,70 @@ li input[type="checkbox"] {
   cursor: pointer;
 }
 
+@media screen and (max-width:1200px) {
+  .container {
+    width: 70%;
+  }
+}
+@media screen and (max-width:820px) {
+  .container {
+    width: 82%;
+  }
+ 
+}
+@media screen and (max-width:720px) {
+  .container {
+    width: 82%;
+  }
+  .content input {
+    width: 88%;
+  }
+}
+@media screen and (max-width:600px) {
+  .container {
+    width: 82%;
+  }
+  .content input {
+    width: 87%;
+   
+  }
+  .content button {
+     margin-left: 0px;
+    /* margin-right: 0px; */
+  }
+  h1 {
+    font-size:1.8rem ;
+  }
+}
+@media screen and (max-width:480px) {
+  .container {
+    width: 82%;
+  }
+  .content input {
+    width: 84%;
+   
+  }
+  .content button {
+     margin-left: 0px;
+    /* margin-right: 0px; */
+  }
+  h1 {
+    font-size:1.8rem ;
+  }
+}
+@media screen and (max-width:400px) {
+  .container {
+    width: 87%;
+  }
+  .content input {
+    width: 81%;
+   
+  }
+  .content button {
+     margin-left: 0px;
+    /* margin-right: 0px; */
+  }
+  h1 {
+    font-size:1.8rem ;
+  }
+}
