@@ -1,25 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="index.css">
-  <title>Todolist</title>
+  <title>TO do list</title>
 </head>
+
 <body>
-  <div class="container">
-    <div class="header">
-      <h1>Your Todo list</h1>
-    </div>
-    <div class="content">
-      <input type="text" name="input" id="input" placeholder="Add your Task">
-      <button>+</button>
-    </div>
-    <div class="tasktext">
+  <header>
+    <h1>📝 My Todo List</h1>
+    <p>Stay focused. Get things done.</p>
+  </header>
+  <main>
+    <div id="sidebar">
+      <h2>Menu</h2>
       <ul>
+        <li><a href="#">Privacy and policies</a></li>
+        <li><a href="#">Setting</a></li>
+        <li><a href="#">Logout</a></li>
       </ul>
     </div>
-  </div>
+    <div id="maincontent">
+      <div class="container">
+        <div class="above">
+          <h1>Things to do</h1>
+          <div class="inputbox">
+            <input id="task" type="text" placeholder="Add todo" >
+            <input id="category" type="text" placeholder="Add category">
+            <input id="date" type="date">
+            <button id="addbtn">+</button>
+          </div>
+        </div>
+        <search>
+          <input id="search" type="search" placeholder="search your work">
+        </search>
+       <div class="filter">
+        <button id="allbtn">All</button>
+        <button id="pendingbtn">Pending</button>
+        <button id="completedbtn">Completed</button>
+       </div>
+
+        <div class="list">
+          <ul id="tasklist">
+            
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
   <script src="index.js"></script>
 </body>
+
 </html>
